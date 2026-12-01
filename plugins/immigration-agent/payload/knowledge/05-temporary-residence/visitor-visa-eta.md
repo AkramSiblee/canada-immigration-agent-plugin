@@ -2,7 +2,7 @@
 domain: 05-temporary-residence
 topic: visitor-visa-eta
 status: verified
-last_verified: 2026-11-07
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -31,7 +31,8 @@ sources:
 ## Recent changes (2025-2027)
 - 2026-05-26: Indonesia and Malaysia partial visa exemption (eTA, air) (H)
 - 2026-06-05: eTA for marine arrivals from SPM (H)
-- 2026-05-27: Ebola temporary measures in force to 2026-11-27 (DRC, Uganda, South Sudan; by last country of residence) (H)
+- 2026-05-27: Ebola temporary measures in force (DRC, Uganda, South Sudan; by last country of residence) (H)
+- 2026-11-27: Ebola measures extended to 23:59:59 ET 2027-02-25. Visas and eTAs suspended even if already approved; applications not finalized; exemptions on request. See 06-protection-humanitarian/special-measures-and-public-policies.md (IRCC notice: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html) (H)
 
 ## Consultant pitfalls
 - The conditional eTA (visa-required countries) works **only for air travel**. Driving from the US needs a TRV.

@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: alberta
 status: verified
-last_verified: 2026-11-25
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -50,23 +50,28 @@ sources:
 - Worker streams require a **Worker EOI (WEOI)**, in place since 2024-09-30. Valid 1 year. Points grid: see below.
 - Draws are "not regularly scheduled".
 
-### 2026 allocation (processing page, 2026-11-04)
+### 2026 allocation (processing page, last updated 2026-11-18, read 2026-12-01)
 | Stream | Allocation | Issued | Remaining | To process | Assessing apps received on/before |
 |---|---|---|---|---|---|
-| **Total** | **6,603** | 6,108 | 495 | 756 | |
-| Alberta Opportunity | 3,562 | 3,386 | 176 | 113 | 2026-08-02 |
-| Rural Renewal | 1,057 | 866 | 191 | 20 | 2026-10-09 |
-| Tourism and Hospitality | 156 | 146 | 10 | under 10 | 2026-11-02 |
-| Dedicated Health Care | 518 | 365 | 153 | 33 | 2026-09-25 |
-| AEE Accelerated Tech | 619 | 596 | 23 | 83 | 2026-07-08 |
-| AEE Law Enforcement | 12 | under 10 | n/a | under 10 | 2026-09-24 |
-| AEE priority sectors and others | 619 | 703 (over) | — | 292 | 2026-07-24 |
-| Entrepreneur (2026-11-18) | 60 | 41 | 19 | 208 | |
+| **Total** | **6,603** | 6,440 | 163 | 717 | |
+| Alberta Opportunity | 3,562 | 3,456 | 106 | 78 | 2026-08-31 |
+| Rural Renewal | 1,057 | 940 | 117 | 44 | 2026-11-09 |
+| Tourism and Hospitality | 156 | 153 | 3 | under 10 | 2026-11-05 |
+| Dedicated Health Care | 518 | 401 | 117 | 21 | 2026-09-25 |
+| AEE Accelerated Tech | 619 | 637 (over) | — | 31 | 2026-08-18 |
+| AEE Law Enforcement | 12 | under 10 | n/a | under 10 | 2026-11-18 |
+| AEE priority sectors and others | 619 | 803 (over) | — | 332 | 2026-08-10 |
+| Entrepreneur | 60 | 41 | 19 | 208 | evaluated upon receipt |
+- Express Entry pathways can exceed allocation (page cites a small federal administrative overage). **50 physician and 12 Francophone nominations** were issued from additional federal spaces and do not count toward the 6,603 (H).
+- Previous read (2026-11-04): 6,108 issued, 495 remaining, 756 to process.
 - +200 federal top-up (2026-08-10). The national pool of up to 10,000 extra spaces for practice-ready physicians or Francophones is available.
 
 ### Recent draws
 | Date | Stream | Min score | ITAs |
 |---|---|---|---|
+| 2026-11-13 | Alberta Opportunity | 55 | 241 |
+| 2026-11-09 | Tourism and Hospitality | 72 | 20 |
+| 2026-11-06 | Rural Renewal | 51 | 113 |
 | 2026-11-02 | Rural Renewal | 51 | 173 |
 | 2026-10-30 | Alberta Opportunity | 59 | 132 |
 | 2026-10-29 | Dedicated Health Care (non-EE) | 50 | 64 |
@@ -201,11 +206,11 @@ Pages read 2026-11-17. Alberta pages show no "last updated" date (footer "© 202
 - https://www.alberta.ca/aaip-graduate-entrepreneur-stream-eligibility ; https://www.alberta.ca/aaip-graduate-entrepreneur-stream-how-to-apply
 - https://www.alberta.ca/aaip-foreign-graduate-entrepreneur-stream-eligibility ; https://www.alberta.ca/aaip-foreign-graduate-entrepreneur-stream-how-to-apply
 - https://www.alberta.ca/aaip-farm-stream ; https://www.alberta.ca/aaip-farm-stream-eligibility ; https://www.alberta.ca/aaip-farm-stream-how-to-apply
-- https://www.alberta.ca/aaip-updates (latest entry 2026-08-12); https://www.alberta.ca/aaip-processing-information (2026-11-04)
+- https://www.alberta.ca/aaip-updates (latest entry 2026-08-12); https://www.alberta.ca/aaip-processing-information (last updated 2026-11-18, read 2026-12-01)
 - IRCC C60: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/temporary-residents/foreign-workers/exemption-codes/canadian-interests-significant-benefit-entrepreneurs-self-employed-candidates-seeking-operate-business-r205-c11.html (modified 2026-04-16)
 
 ### Latest draws
-- 2026-10-30 Alberta Opportunity: minimum 59, 132 invited. 2026-11-02 Rural Renewal: minimum 51, 173 invited.
+- 2026-10-30 Alberta Opportunity: minimum 59, 132 invited. 2026-11-02 Rural Renewal: minimum 51, 173 invited. 2026-11-06 Rural Renewal: 51, 113. 2026-11-09 Tourism and Hospitality: 72, 20. 2026-11-13 Alberta Opportunity: 55, 241 (none after 2026-11-13 on the page updated 2026-11-18, read 2026-12-01).
 
 ## Recent changes (2025-2027)
 - 2026-02-25: Worker EOI wage and hours fields added; WEOIs without them excluded from future draws (H)
@@ -218,7 +223,7 @@ Pages read 2026-11-17. Alberta pages show no "last updated" date (footer "© 202
 - 2026-08-12: entrepreneur eligibility clarified, no criteria change (H)
 
 ## Consultant pitfalls
-- Most 2026 allocation is used (495 remaining; AEE priority sectors already over-issued). Expect few or no new nominations before 2027.
+- Most 2026 allocation is used (163 remaining at 2026-11-18; AEE Tech and priority sectors already over-issued). Expect few or no new nominations before 2027.
 - Rural Renewal endorsement now expires after 1 year. Apply before expiry.
 - In-Canada Rural Renewal applicants must keep valid work permits. Maintained status issues are a common risk.
 - The WEOI fee is non-refundable and the EOI lasts 1 year. Don't file EOIs for clients who can't meet stream criteria.

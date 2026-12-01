@@ -2,7 +2,7 @@
 domain: 08-inadmissibility
 topic: criminality-rehabilitation-arc
 status: verified
-last_verified: 2026-11-07
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -12,6 +12,7 @@ sources:
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/admissibility-enforcement/overcome-criminal-convictions.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/admissibility-enforcement/authorization-return-canada.html
   - https://ircc.canada.ca/english/information/fees/fees.asp
+  - https://ircc.canada.ca/english/information/fees/fee-changes.asp
 ---
 # Criminality, rehabilitation, ARC
 
@@ -40,7 +41,7 @@ sources:
   - (b) two or more foreign **summary** offences: **5 yrs** after sentences
   - (c) one act not convicted: 10 yrs
   - Not available for serious criminality.
-- **Individual** (s.36(3)(c); IRPR s.17): **5 yrs** after the end of the sentence (incl. probation). Application to IRCC. Fee **$246.25** (criminality) / **$1,231** (serious criminality) since 2025-12-01. Processing can exceed 1 yr.
+- **Individual** (s.36(3)(c); IRPR s.17): **5 yrs** after the end of the sentence (incl. probation). Application to IRCC. Fee **$250.50** (criminality) / **$1,252** (serious criminality) since 2026-12-01 (were $246.25 / $1,231). No transition rule stated. Processing can exceed 1 yr.
 - **Record suspension** (Canada): ends inadmissibility. **Foreign pardons**: case-by-case (visa office assesses).
 - **TRP** (IRPA s.24): interim entry where rehabilitation is not yet available (see 05-temporary-residence/trp-restoration-maintained-status.md).
 
@@ -48,9 +49,10 @@ sources:
 - **Departure order**: no ARC if the person leaves within **30 days** of the order becoming enforceable; otherwise it becomes a deportation order.
 - **Exclusion order**: ARC needed for **1 yr** (s.225(1)-(2)); **5 yrs** if for misrepresentation (s.225(3)).
 - **Deportation order**: ARC needed **permanently** (s.226(1)).
-- Fee **$492.50** (since 2025-12-01). Repay removal costs if CBSA paid (escorted air $13,098.96; other $3,905.28).
+- Fee **$501.00** (since 2026-12-01; was $492.50). Repay removal costs if CBSA paid (escorted air $13,098.96; other $3,905.28).
 
 ## Recent changes (2025-2027)
+- 2026-12-01: ARC $501.00; rehabilitation $250.50 / $1,252 (IRCC fee-changes page dated 2026-11-25) (H)
 - 2025-12-01: ARC $492.50; rehabilitation $246.25 / $1,231 (H)
 - 2026-04-01: removal cost repayment indexed (H)
 
@@ -64,7 +66,7 @@ sources:
 - Rehabilitation not demonstrated (insufficient evidence of reform, recent offences); equivalency determined unfavourably; undisclosed records
 
 ## Re-verify before advising
-- ARC $492.50; rehab $246.25 / $1,231 since 2025-12-01 (confirmed; fee-schedule.md)
+- ARC $501.00; rehab $250.50 / $1,252 since 2026-12-01 (fee-changes page; confirm the fee list shows the new amounts; fee-schedule.md)
 - Impaired-driving IRCC page
 
 ## Sources

@@ -2,7 +2,7 @@
 domain: 14-policy-tracker
 topic: legislation-and-regulations
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -21,6 +21,8 @@ sources:
   - https://gazette.gc.ca/rp-pr/p2/2026/2026-03-11/html/sor-dors40-eng.html
   - https://www.parl.ca/legisinfo/en/bill/45-1/c-12
   - https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors219-eng.html
+  - https://www.parl.ca/legisinfo/en/bill/45-1/c-43
+  - https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html
 ---
 # Legislation and regulations
 
@@ -34,7 +36,8 @@ sources:
 |---|---|---|---|
 | Bill C-12, *Strengthening Canada's Immigration System and Borders Act*, S.C. 2026, c. 4 | Royal Assent 2026-03-26 | SI/2026-59: ss. 31, 34, 35, 41-45, 48, 49, 51, 52, 55, 58 in force **2026-11-03**. Asylum bars retroactive to 2025-06-03 | H |
 | Bill C-3 (citizenship, first-generation limit) | In force 2025-12-15 | see 07-citizenship-pr-status/citizenship-proof-bill-c3.md | H |
-| Other immigration bills before Parliament | None found on LEGISinfo (checked 2026-11-12; search page partly unreadable) | — | M |
+| Bill C-43, *Budget 2026 Implementation Act, No. 1* (budget tabled 2026-11-05) | **First reading 2026-11-26** (not law) | Summary: **Div. 41** amends the *Department of Citizenship and Immigration Act* so the Minister can provide services to other federal departments, boards and agencies, and collect and share personal information, including SINs, to deliver them. **Div. 43** amends C-12 (S.C. 2026, c. 4): updates not-yet-in-force anti-money-laundering amendments on enrolment. Summary names no IRPA, Citizenship Act or CICC Act changes, but only the first third of the bill text was read | M |
+| Other immigration bills before Parliament | Checked 2026-12-01 (LEGISinfo, keyword "immigration", 45-1): S-215 *National Immigration Month Act* (2nd reading in the House, 2026-11-18; symbolic); C-213, C-212, C-274 not moving; C-39 *Building Canada Strong Act* (report stage, time allocation 2026-11-30): bill summary shows no immigration content (text only partly read); C-219 (Magnitsky Law No. 3) awaiting Royal Assent: effect on IRPA not checked | — | M |
 
 ### 2026 regulations (Canada Gazette Part II)
 | SOR | Title | In force | Gist | Conf. |
@@ -59,6 +62,7 @@ sources:
 - Bill C-3 in force 2025-12-15 (H)
 - New: SOR/2026-220 AMPs on ghost consultants and on representatives/advisers who misrepresent or counsel it, in force 2026-10-23 (H)
 - New: SOR/2026-217 Rural Community Immigration class, in force 2026-10-22 (H)
+- 2026-11-26: Bill C-43 (Budget 2026 Implementation Act, No. 1) first reading. Amends the Department of Citizenship and Immigration Act (Div. 41: services for other federal bodies, personal information and SIN sharing) and C-12 (Div. 43: anti-money-laundering enrolment amendments) (M)
 
 ## Consultant pitfalls
 - **AMPs (SOR/2026-220)** target paid representatives and advisers (incl. unauthorized ones), not applicants: $15,000 base for misrepresenting or counselling it, names published after review. Applicants still face the s.40 five-year bar (08-inadmissibility/misrepresentation-s40.md).
@@ -76,6 +80,8 @@ sources:
 - Read SOR/2026-221 (Citizenship AMPs) in full
 - RCI transition dates (pilot recommendations end 2026-12-31; MIs until 2027-06-30)
 - New Gazette II issues every second Wednesday. Checked 2026-11-16: newest Part II issue still 2026-11-04 (SOR/2026-209 to 228); 2026-11-18 issue not yet published. Part I 2026-11-14: no immigration items
+- Bill C-43: read the full text for IRPA, Citizenship Act or CICC Act changes outside the summary; track stages and Royal Assent
+- Checked 2026-12-01: Gazette Part II 2026-11-18 (19 instruments, SOR/2026-229 to 235, SI/2026-62 to 73): no immigration items. Part II 2026-12-02 not yet out. Part I 2026-11-21 (No. 47), 2026-11-28 (No. 48) and Extra No. 9 of 2026-11-30 (electoral lists): no immigration items (H)
 - Checked 2026-11-17: Part II 2026-11-18 index not yet online (404: https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html); re-check 2026-11-18. Part I 2026-11-14 (latest; https://gazette.gc.ca/rp-pr/p1/2026/2026-11-14/html/index-eng.html) re-read: no immigration, citizenship or IRPA/IRPR items, no MI (incl. no start-up pilot MI) (H)
 
 ## Sources
@@ -92,5 +98,7 @@ sources:
 - SOR/2026-149: https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors149-eng.html
 - SOR/2026-40: https://gazette.gc.ca/rp-pr/p2/2026/2026-03-11/html/sor-dors40-eng.html
 - Bill C-12 LEGISinfo: https://www.parl.ca/legisinfo/en/bill/45-1/c-12
+- Bill C-43 LEGISinfo (read 2026-12-01): https://www.parl.ca/legisinfo/en/bill/45-1/c-43 ; first-reading text: https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
+- Gazette II 2026-11-18 index (read 2026-12-01): https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html
 - Gazette II 2026-07-01 index: https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/index-eng.html
 All read 2026-11-07.

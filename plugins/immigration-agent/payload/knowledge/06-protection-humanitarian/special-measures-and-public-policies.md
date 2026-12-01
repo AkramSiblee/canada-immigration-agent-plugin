@@ -2,11 +2,12 @@
 domain: 06-protection-humanitarian
 topic: special-measures-and-public-policies
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html
+  - https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/situations-abroad.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/ukraine-measures.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/israel-west-bank-gaza-2023.html
@@ -31,13 +32,14 @@ sources:
 | **Iran** | From 2026-03-01: measures only for **work permit holders** (permit issued by 2025-02-28); apply by **2027-03-31**. Visitors, students and TRP holders excluded | 2027-03-31 |
 | **Afghanistan** | **Not accepting new applications**; existing files prioritized | — |
 | **Hong Kong** | PR pathways **closed 2026-08-31**. OWP policy remains to May 2029 | 2029-05 |
-| **Ebola** (DRC, South Sudan, Uganda) | In force **2026-05-27 to 23:59:59 ET 2026-11-27**. Immigration documents **suspended** for foreign nationals whose **last country of residence** (not citizenship) is an affected country; applications not finalized; travel restricted. Affected people may request an exemption. Page updated 2026-09-28 | **2026-11-27** |
+| **Ebola** (DRC, South Sudan, Uganda) | In force **2026-05-27 to 23:59:59 ET 2027-02-25** (extended 90 days by IRCC notice 2026-11-27; was 2026-11-27). Immigration documents **suspended** for foreign nationals whose **last country of residence** (not citizenship) is an affected country, even if a visa, permit or eTA was already approved; applications processed but not finalized; travel restricted. Affected people may request an exemption. Page updated 2026-11-27 | **2027-02-25** |
 
 ## Recent changes (2025-2027)
 - 2026-03-01: Iran measures narrowed to work permit holders (H)
 - 2026-04-01: Ukraine measures changed (H)
 - 2026-08-31: Hong Kong PR pathways closed (H)
 - 2026-10-28: Haiti extended to 2027-12-30; Sudan update (H; baseline "Oct 27" is the notice date)
+- 2026-11-27: Ebola measures extended 90 days to 23:59:59 ET 2027-02-25 (IRCC notice and Ebola page, both 2026-11-27) (H)
 
 ## Consultant pitfalls
 - Most crisis PR pathways are closed. Only renewals or extensions remain. Check eligibility dates (permit issue dates, arrival dates).
@@ -48,8 +50,8 @@ sources:
 - Outside eligibility window; prior status not under the qualifying public policy
 
 ## Re-verify before advising
-- Public policy end dates (Ebola 2026-11-27; Ukraine/Iran 2027-03-31; Haiti 2027-12-30)
-- After 2026-11-27: check whether the Ebola measures were extended or ended. **Checked 2026-11-20:** page still reads "Extended until November 27, 2026"; no further extension posted (H; https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html)
+- Public policy end dates (Ebola 2027-02-25; Ukraine/Iran 2027-03-31; Haiti 2027-12-30)
+- After 2027-02-25: check whether the Ebola measures were extended again or ended. **Checked 2026-12-01:** page reads "will end at 23:59:59 ET on February 25, 2027" (H)
 
 ## Sources
 - Situations abroad (2026-05-27): https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/situations-abroad.html
@@ -60,5 +62,6 @@ sources:
 - Iran (2026-10-14): https://www.canada.ca/en/immigration-refugees-citizenship/services/iran.html
 - Afghanistan (2026-03-02): https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/afghanistan.html
 - Hong Kong notice (2026-08-28): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/hongkong-permanent-residence-pathways-closing-new-applications.html
-- Ebola 2026 (updated 2026-09-28): https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html
-All read 2026-11-07.
+- Ebola 2026 (updated 2026-11-27; read 2026-12-01): https://www.canada.ca/en/immigration-refugees-citizenship/services/special-measures/ebola-2026.html
+- Ebola extension notice (2026-11-27): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html
+All others read 2026-11-07.

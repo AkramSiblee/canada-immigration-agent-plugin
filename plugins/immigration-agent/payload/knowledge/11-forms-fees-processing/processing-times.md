@@ -2,7 +2,7 @@
 domain: 11-forms-fees-processing
 topic: processing-times
 status: verified
-last_verified: 2026-11-19
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -21,20 +21,20 @@ sources:
 - By category with date checked (use IRCC tool)
 
 ## Current rules
-**Always check the IRCC tool on the day you advise. Times change weekly.** IRCC JSON "lastupdated": **2026-11-18** (visas, permits, other lines); PR and citizenship estimates **2026-11-17**. Read 2026-11-19. The dashboard's "IRCC data" page shows every line from `templates/ircc/processing-times*.csv` (built by `scripts/ircc_times.py build`).
+**Always check the IRCC tool on the day you advise. Times change weekly.** IRCC JSON "lastupdated": **2026-11-25** (visas, permits, other lines); PR and citizenship estimates **2026-11-17** (unchanged). Read 2026-12-01. The dashboard's "IRCC data" page shows every line from `templates/ircc/processing-times*.csv` (built by `scripts/ircc_times.py build`).
 
 ### Temporary residence from outside Canada (by country of residence; examples)
 | Country | Visitor visa | Study permit | Work permit | Super visa |
 |---|---|---|---|---|
-| India | 31 days | 7 weeks | 10 weeks | 88 days |
-| China | 49 days | 12 weeks | 4 weeks | 90 days |
-| Philippines | 23 days | 5 weeks | 10 weeks | 97 days |
-| Nigeria | 98 days | 11 weeks | 10 weeks | 27 days |
-| USA | 18 days | 4 weeks | 3 weeks | 75 days |
-| UK | 19 days | 3 weeks | 5 weeks | 97 days |
-| France | 28 days | 2 weeks | 2 weeks | 99 days |
+| India | 33 days | 7 weeks | 9 weeks | 91 days |
+| China | 45 days | 12 weeks | 5 weeks | 86 days |
+| Philippines | 22 days | 6 weeks | 10 weeks | 80 days |
+| Nigeria | 95 days | 12 weeks | 10 weeks | 26 days |
+| USA | 21 days | 4 weeks | 4 weeks | 86 days |
+| UK | 19 days | 4 weeks | 7 weeks | 97 days |
+| France | 26 days | 2 weeks | 2 weeks | 110 days |
 
-- **All countries, all four:** `templates/ircc/processing-times-country.csv` (dashboard "IRCC data" page; IRCC data lastupdated 2026-11-18). Visitor and super visa also in 05-temporary-residence/visitor-country-reference.md.
+- **All countries, all four:** `templates/ircc/processing-times-country.csv` (dashboard "IRCC data" page; IRCC data lastupdated 2026-11-25). Visitor and super visa also in 05-temporary-residence/visitor-country-reference.md.
 
 ### PR and citizenship (IRCC inventory page, decisions Sep 2025-Aug 2026)
 - FSW/CEC (EE): about **76%** within the 6-month standard; about 50% in 5 months or less.
@@ -48,7 +48,7 @@ sources:
 - Delay escalation: mandamus is Federal Court, so lawyer only. 2025-26 Federal Court mandamus reports reviewed involve multi-year delays (secondary, Conf. M; judgments not read).
 
 ### Notes
-- Ebola (2026-05-27 to 23:59:59 ET 2026-11-27): applications not finalized for foreign nationals whose last country of residence is DRC, South Sudan or Uganda; travel restricted; exemptions on request (H; see 06-protection-humanitarian/special-measures-and-public-policies.md).
+- Ebola (2026-05-27, extended 2026-11-27 for 90 days to 23:59:59 ET 2027-02-25): applications not finalized for foreign nationals whose last country of residence is DRC, South Sudan or Uganda; travel restricted; exemptions on request (H; see 06-protection-humanitarian/special-measures-and-public-policies.md).
 
 ### Pass 2: PR, citizenship, PR card (secondary aggregators, about Sep-Nov 2026; M)
 | Line | Reported time |
@@ -92,14 +92,15 @@ sources:
 | Proof of citizenship (certificate) | About 35 months | About 139,200 |
 - These are IRCC's **forward-looking** estimates for an application submitted now (queue-based), not historical 80% times.
 
-### Official other lines (IRCC non-country data, updated 2026-11-18, read 2026-11-19) (H)
-- PR card: new PR **32 days**; renewal **50 days**. eTA 5 minutes. IEC 4 weeks. SAWP 7 days.
-- In Canada: visitor visa from inside Canada 12 days / visitor extension 296 days; study extension 52 days; **work permit extension 119 days**.
+### Official other lines (IRCC non-country data, updated 2026-11-25, read 2026-12-01) (H)
+- PR card: new PR **33 days**; renewal **50 days**. eTA 5 minutes. IEC 4 weeks. SAWP 7 days.
+- In Canada: visitor visa from inside Canada 12 days / visitor extension 280 days; study extension 52 days; **work permit extension 118 days**.
 - Citizenship renunciation 4 months; search 18 months; adoption part 1: 5 months; resumption: not enough data.
 - Verification of status 20 weeks; replace document 11 weeks; amend IMM 16 weeks; amend TR 11 weeks.
 - Not in the data: PGWP (in-Canada work permit line used), FST EE (not enough data).
 
 ## Recent changes (2025-2027)
+- 2026-11-25: IRCC visa/permit and other lines updated: visitor extension 280 days (was 296); work permit extension 118; new PR card 33; India visitor 33 days, work 9 weeks; USA super visa 86 days; UK work 7 weeks. PR and citizenship estimates unchanged since 2026-11-17 (H)
 - 2026-11-17/18: IRCC times updated: FSW about 9 months (was 7), CEC 6; spouse outside Canada (outside QC) about 19 months, in Canada about 27; PGP about 26; protected persons in Canada about 11; proof of citizenship about 35; PR card renewal 50 days; work permit extension 119 days (H)
 - 2026-11-04: IRCC times updated (H)
 - 2026-10-09: proof of citizenship estimate about 34 months (post Bill C-3 demand) (H)
@@ -116,10 +117,10 @@ sources:
 - Capture EE, PNP, spousal, PGWP, citizenship and PR card times when the tool loads
 
 ## Sources
-- IRCC processing JSON (2026-11-18): https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json
+- IRCC processing JSON (2026-11-25): https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-en.json
 - IRCC tool: https://www.canada.ca/en/immigration-refugees-citizenship/services/application/check-processing-times.html
 - Inventory/service standards: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/application-processing-system.html
 - Secondary aggregators (Pass 2 table): https://www.y-axis.com/news/canada-updates-processing-times-express-entry-provincial-nominee-programs/ ; https://www.getnorthpath.com/tools/processing-times ; https://trenityconsultants.com/ircc-processing-times-2026/
 - IRCC forward-looking processing data (official, 2026-11-17): https://www.canada.ca/content/dam/ircc/documents/json/flpt-en.json
-- IRCC non-country processing data (official, 2026-11-18): https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-non-country-en.json
+- IRCC non-country processing data (official, 2026-11-25): https://www.canada.ca/content/dam/ircc/documents/json/data-ptime-non-country-en.json
 IRCC feeds read 2026-11-19; secondary aggregators read 2026-11-07.

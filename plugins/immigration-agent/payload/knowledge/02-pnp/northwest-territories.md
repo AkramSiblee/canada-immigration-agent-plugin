@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: northwest-territories
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -31,6 +31,7 @@ sources:
 ### 2026 status (official, read 2026-11-08)
 - **Allocation: 350** (197 initially, +103 on 2026-08-07, **+50 on 2026-11-10**; official newsroom headline 2026-11-10, total 350 per CIC News 2026-11-11) (H).
 - **Extra Employer-Driven EOI draw 2026-11-18**; profiles due 2026-11-17 11:59 p.m. NWT time; be ready to apply within one week of ITA (CIC News 2026-11-11) (M). NWT fully used its allocations in 2024 and 2025. No 2026 usage figure is published.
+- **2026-11-18 draw result: not published** (2026-12-01). The newsroom's newest item is the 2026-11-10 allocation headline, and the Employer-Driven Stream page shows no results; secondary sources searched gave no invitation count either. Number of ITAs unknown; ask immigration@gov.nt.ca (M).
 - **Employer-Driven and Francophone streams opened 2026-03-09.** Francophone and Business are first come, first served.
 - No 2026 closure notice found. Employer-Driven: 2026-11-18 draw added (see above); 2027 rounds after the 2027 allocation.
 - **Conflict:** the Immigrate Here and Francophone pages still carry an undated banner saying the 2025 intake closed at the cap of 300. The 2026 releases are later and govern.

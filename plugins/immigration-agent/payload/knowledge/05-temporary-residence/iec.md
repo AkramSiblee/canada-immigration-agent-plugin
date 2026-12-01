@@ -2,13 +2,14 @@
 domain: 05-temporary-residence
 topic: iec
 status: verified
-last_verified: 2026-11-07
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility/eligibility-by-country.html
   - https://ircc.canada.ca/english/information/fees/fees.asp
+  - https://ircc.canada.ca/english/information/fees/fee-changes.asp
 ---
 # International Experience Canada (IEC)
 
@@ -26,9 +27,10 @@ sources:
 | Young Professionals (C21) | Employer-specific; signed job offer | Employer Portal offer + $230 compliance fee |
 | International Co-op (C20) | Employer-specific; internship tied to studies | Student or recent grad |
 - Common requirements: CAN$2,500 funds; health insurance for the whole stay; return ticket or funds; no accompanying dependants; police certificate at work permit stage.
-- Fees: **IEC participation $184.75** (since 2025-12-01) + $100 OWP holder fee (Working Holiday) + biometrics $85.
+- Fees: **IEC participation $187.75** (since 2026-12-01; was $184.75) + $100 OWP holder fee (Working Holiday) + biometrics $85. No transition rule stated for the increase: pay $187.75 on anything submitted from 2026-12-01.
 
 ## Recent changes (2025-2027)
+- 2026-12-01: IEC fee $184.75 rose to $187.75 (IRCC fee-changes page dated 2026-11-25, #iec-2026) (H)
 - 2025-12-01: IEC fee $179.75 rose to $184.75 (H)
 - 2026 season closed (H)
 

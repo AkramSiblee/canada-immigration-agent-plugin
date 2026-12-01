@@ -2,7 +2,7 @@
 domain: 14-policy-tracker
 topic: ministerial-instructions-and-program-delivery
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -53,7 +53,7 @@ sources:
 | Home Care Worker pilots | **PAUSED/CLOSED** "until further notice" (IRCC caregivers page labels "Closed"); no reopening date | Since 2025-12-19 | notice 2025-12-19; MI86-88 | H |
 | Hong Kong PR pathways | **CLOSED** to new applications 2026-08-31. The Hong Kong OWP policy stays until May 2029 | — | notice 2026-08-28 | H |
 | Refugee sponsorship: Groups of Five and Community Sponsors | **PAUSED** until 2026-12-31 (first paused 2024-11-29) | Re-check in Jan 2027 | notice 2025-11-21 | H |
-| Express Entry | Open. New CRS from 2026-11-03 (MI 2026-1); draws paused for rescoring, "up to 2 weeks" (last round #453, 2026-10-28). **No round published and no restart date announced as of 2026-11-17** (IRCC rounds JSON). Profile LMIA field not yet updated: use the 00000 workaround | Restart date: re-verify | MI 2026-1; CRS page (2026-11-03) | H |
+| Express Entry | Open. New CRS from 2026-11-03 (MI 2026-1). **Rounds restarted 2026-11-23** after the rescoring pause (last old-CRS round #453, 2026-10-28): #454 PNP 1,999 ITAs / CRS 673 (2026-11-23); #455 French 6,000 / 401 (2026-11-25); #456 STEM 600 / 547 (2026-11-26; JSON tie-break 2025-12-02 needs confirmation). No CEC round yet (IRCC rounds JSON read 2026-12-01). Profile LMIA field not yet updated: use the 00000 workaround | Ongoing rounds | MI 2026-1; CRS page (2026-11-03); rounds JSON | H |
 | Rural Community Immigration | **Pilot OPEN until 2026-12-31** (recommendations dated 2026-12-31 or earlier; apply for PR before they expire). **Pilot closes 2027-01-01**; the permanent **Rural Community Immigration Program opens 2027-01-01** (IRCC page 2026-11-09). Class in IRPR s.87.4 since 2026-10-22; pilot MIs to 2027-06-30 | Class in force 2026-10-22; program opens 2027-01-01 | SOR/2026-217; IRCC RCI Program and Pilot pages (2026-11-09) | H |
 | **Quebec business programs** (Investor, Entrepreneur, Self-Employed) | **OPEN**: applications accepted at any time, no cap, no Arrima step (paper to MIFI). French oral level 7 since 2024-01-01. About 500 admissions planned for 2026 (M). Watch: the PQ government (sworn in 2026-10-21) proposes a moratorium on permanent economic immigration from abroad; not adopted (M; see announced-for-2027.md) | Since 2024-01-01 (current rules) | quebec.ca business pages (2026-11-09 / 2026-11-10); 03-quebec/business-immigration.md | H |
 | **PEQ (Quebec)** | **CLOSED** since 2026-10-31 (window opened 2026-07-02); no new window announced | 2026-10-31 | Quebec PEQ page (2026-10-29) | H |
@@ -95,7 +95,7 @@ sources:
 - **Unaccompanied minors ineligible-claim exemption** policy (2026-05-19): revoked 2026-11-03.
 - **Natural disasters and emergency services personnel** policies, 2026-2028 (2026-04-01).
 - **PRRA changes:** Iran (2025-12-19), Uganda (2026-06-19), Israel and Palestine (2026-09-29).
-- **Ebola temporary measures** (DRC, South Sudan, Uganda): in force 2026-05-27 to 23:59:59 ET 2026-11-27. Immigration documents suspended and applications not finalized for foreign nationals whose **last country of residence** (not citizenship) is an affected country; exemption requests possible. Re-check on 2026-11-28 (H; see 06-protection-humanitarian/special-measures-and-public-policies.md).
+- **Ebola temporary measures** (DRC, South Sudan, Uganda): in force from 2026-05-27; **extended 90 days to 23:59:59 ET 2027-02-25** (IRCC notice 2026-11-27). Immigration documents suspended and applications not finalized for foreign nationals whose **last country of residence** (not citizenship) is an affected country; exemption requests possible. The notice gives no separate start date for the extension. Re-check on 2027-02-26 (H; see 06-protection-humanitarian/special-measures-and-public-policies.md).
 
 ## Recent changes (2025-2027)
 - 2025-11-21: Groups of Five / community sponsor pause extended to 2026-12-31 (H)
@@ -108,6 +108,8 @@ sources:
 - 2026-09-09: work permit holders may study up to 6 months without a study permit, until 2027-12-31 (H)
 - 2026-10-22: SOR/2026-217 Rural Community Immigration class in force (Gazette II 2026-11-04) (H)
 - 2026-11-03: MI 2026-1 Express Entry rescoring; LMIA exemption public policy (H)
+- 2026-11-23: Express Entry rounds restarted under the new CRS (#454-#456 by 2026-11-26) (H)
+- 2026-11-27: Ebola temporary measures extended to 2027-02-25 (H)
 - 2026-11-09: IRCC pages: Rural Community Immigration Pilot closes 2027-01-01; permanent Rural Community Immigration Program opens 2027-01-01. **Correction:** the tracker listed the class as "OPEN" from 2026-10-22; intake under the permanent program starts 2027-01-01 (H)
 - **Correction to baseline:** the PGP pause started with MI89 for the 2026 calendar year (effective 2026-01-01). The 2026-07-15 notice extends it "until further notice"; it did not create it.
 
@@ -125,18 +127,18 @@ sources:
 
 ## Re-verify before advising
 - Every open/closed status before advising
-- Express Entry draw restart date and first post-Nov 3 cut-offs. **Trigger:** first round numbered 454 or later in the IRCC rounds JSON. Then update crs-scoring.md and category-draws-history.md
+- Express Entry new-CRS rounds: restarted 2026-11-23 (#454-#456 logged in category-draws-history.md). Next: first CEC round under the new CRS; confirm the #456 tie-break date. crs-scoring.md still says no round after 2026-11-03 (not updated in this pass)
 - **High-wage occupation list:** the page is dated 2026-10-16 (2023-2025 data, about 186 NOCs). **Trigger:** any change in the page's modified date or data years. Re-tier affected clients; the tier locks at the ITA date
 - LMIA exemption public policy (Express Entry) still in force; IRCC profile LMIA field fixed (00000 workaround retired?)
 - Federal entrepreneur pilot launch (promised "in 2026")
-- Groups of Five / community sponsor pause after 2026-12-31
+- Groups of Five / community sponsor pause after 2026-12-31 (checked 2026-12-01: no extension notice; Groups of Five page still dated 2026-03-05)
 - RCI permanent program from 2027-01-01: community list, application process, allocations (IRCC program page lists no communities yet, 2026-11-09)
 - Expiry dates of individual crisis public policies (most listing entries show no end date)
 
 ## Sources
 - Rural Community Immigration Program (page 2026-11-09, read 2026-11-12): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration-program.html
 - Rural Community Immigration Pilot (page 2026-11-09, read 2026-11-12): https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/rural-franco-pilots/rural-immigration.html
-- IRCC Notices index, read 2026-11-12 (newest notice 2026-11-05): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
+- IRCC Notices index, read 2026-12-01 (newest notice 2026-11-27, Ebola extension): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
 - MI89 Parents and Grandparents: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/other-goals/mi89.html
 - PGP notice 2026-07-15: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/responsibly-manage-parent-grandparent-program.html
 - Entrepreneurs notice 2025-12-19: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/immigration-measures-entrepreneurs.html
@@ -148,7 +150,8 @@ sources:
 - MI 2026-1 Express Entry: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/amendment-2026-1.html
 - LMIA exemption policy (2026-11-03; read 2026-11-17): https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/exempt-lmia-express-entry.html
 - CRS criteria (2026-11-03) and high-wage list (2026-10-16), read 2026-11-17: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html ; https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html
-- Express Entry rounds JSON (latest #453, 2026-10-28; read 2026-11-17): https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json
+- Express Entry rounds JSON (latest #456, 2026-11-26; read 2026-12-01): https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json
+- Ebola extension notice (2026-11-27): https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html
 - SOR/2026-217 (Gazette II, 2026-11-04): https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors217-eng.html
 - SINP FAQ (2025-12-19): https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/immigration-faqs
 - SINP Entrepreneur EOI (closure 2025-03-27): https://www.saskatchewan.ca/residents/moving-to-saskatchewan/live-in-saskatchewan/by-immigrating/saskatchewan-immigrant-nominee-program/browse-sinp-programs/entrepreneur/entrepreneur-eoi-system

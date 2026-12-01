@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: british-columbia
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -45,9 +45,16 @@ sources:
 - After ITA: **30 calendar days** to submit a complete application.
 - Pool size 2026-11-03: 7,235 registrations.
 
-### Recent draws (invitations page, updated 2026-11-03)
+### Recent draws (invitations page, updated 2026-11-26, read 2026-12-01)
 | Date | Draw | Min score / threshold | ITAs |
 |---|---|---|---|
+| 2026-11-26 | Innovate: High Economic Impact | wage at least $48/h ($98,000/yr), TEER 0-3 | 365 |
+| 2026-11-26 | Innovate (points) | 128 | 419 |
+| 2026-11-17 | Entrepreneur Base / Regional | 117 / 117 | 12 / under 5 |
+| 2026-11-13 | Care: Childcare (ECEs only) | 95 | 153 |
+| 2026-11-13 | Care: Health | 72 | 103 |
+| 2026-11-13 | Veterinary | 100 | under 5 |
+| 2026-11-13 | Build: Construction | 94 | 128 |
 | 2026-10-29 | Innovate: High Economic Impact | wage at least $49/h ($99,000/yr), TEER 0-3 | 524 |
 | 2026-10-29 | Innovate (points) | 131 | 248 |
 | 2026-10-20 | Entrepreneur Base / Regional | 118 / 118 | 10 / under 5 |
@@ -76,8 +83,8 @@ Sources (all read 2026-11-17): EI page "For entrepreneurs and businesses" (page 
 - No EI guide newer than 2024-05-27 is posted (documents page 2026-06-25). No 2025-2026 news item changes EI rules (news page 2026-08-26). (H)
 
 ### Status (2026-11-17)
-- **Base: active.** 2026 ITAs every 4-5 weeks: Jan 13 (115/7), Feb 10 (121/13), Mar 10 (117/7), Apr 14 (115/14), May 5 (115/8), Jun 2 (117/15), Jun 30 (118/14), Jul 28 (117/10), Aug 25 (116/11), Sep 22 (119/10), Oct 20 (118/10). Format: min score / ITAs. [ITA 2026-11-13] (H)
-- **Regional: active, small.** 2026 ITAs: Feb 10 (105/<5), Mar 10 (129/<5), May 5 (115/<5), Jun 2 (117/<5), Jun 30 (113/<5), Aug 25 (116/5), Sep 22 (119/<5), Oct 20 (118/<5). No Regional ITAs Jan, Apr or Jul. [ITA] (H)
+- **Base: active.** 2026 ITAs every 4-5 weeks: Jan 13 (115/7), Feb 10 (121/13), Mar 10 (117/7), Apr 14 (115/14), May 5 (115/8), Jun 2 (117/15), Jun 30 (118/14), Jul 28 (117/10), Aug 25 (116/11), Sep 22 (119/10), Oct 20 (118/10), Nov 17 (117/12). Format: min score / ITAs. [ITA 2026-11-13; Nov 17 from invitations page updated 2026-11-26, read 2026-12-01] (H)
+- **Regional: active, small.** 2026 ITAs: Feb 10 (105/<5), Mar 10 (129/<5), May 5 (115/<5), Jun 2 (117/<5), Jun 30 (113/<5), Aug 25 (116/5), Sep 22 (119/<5), Oct 20 (118/<5), Nov 17 (117/<5). No Regional ITAs Jan, Apr or Jul. [ITA] (H)
 - **Strategic Projects: no public draws.** Access is only by invitation after an information meeting with the BC PNP. No 2026 SP rounds are posted. The EI page gives no open, paused or limited statement. Treat as discretionary and confirm with En.Imm@gov.bc.ca before advising. [EI-page; ITA] (M)
 - No pause of EI intake in 2025 or 2026 found on official pages. 2025 draw history is in the ITA archive and was not checked. (M)
 - BC may limit EI registrations and referrals at any time (Base-PG 3.2(A); Reg-PG 3.1(C)).

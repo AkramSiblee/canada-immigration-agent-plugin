@@ -2,7 +2,7 @@
 domain: 06-protection-humanitarian
 topic: refugee-legal-tests-and-hearings
 status: verified
-last_verified: 2026-11-09
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -54,7 +54,7 @@ sources:
 - **Article 1F:** serious reasons for considering crimes against peace, war crimes, crimes against humanity; serious non-political crime outside Canada before admission; acts contrary to UN purposes. Includes complicity.
 - Criminal or war crimes issues go to a lawyer.
 
-### Chairperson's guidelines (IRB page; numbers dropped from titles 2026-11-03, content unchanged)
+### Chairperson's guidelines (IRB page; numbers dropped from titles 2026-11-03; the RPD hearing-preparation guideline was revoked the same day)
 Members are expected to apply them or explain why not.
 
 | Guideline | Use it for |
@@ -65,6 +65,8 @@ Members are expected to apply them or explain why not.
 | **Accessibility: procedural accommodations** (2023-10-31) | Disability, vulnerability, personal characteristics. Replaced the "vulnerable persons" guideline; no label needed |
 | **Changing date or time of a proceeding** | Postponements in all divisions |
 | **Detention** | Long-term detention, danger to the public, alternatives |
+
+- **Revoked 2026-11-03:** "Preparation and conduct of a hearing in the Refugee Protection Division" (listed under Revoked guidelines). Don't cite it. Hearing procedure is now in the RPD Rules (SOR/2026-219) and the **RPD Practice Notice on Procedural Issues**, amended 2026-11-03 with temporary transitional measures and a Q&A (details not yet read into this file) (H).
 
 ### Preparing for an RPD hearing
 - **Timelines (SOR/2026-219):** personal documents within 30 days of referral; country documents up to 10 days before the hearing; changes to basis of claim information within 5 days of the notice to appear. See `09-procedure-litigation/irb-divisions-and-appeals.md`.
@@ -80,6 +82,7 @@ Members are expected to apply them or explain why not.
 - Resettled minors: Guardianship Protocol. Family reunification first, and long-term care arrangements if resettled.
 
 ## Recent changes (2025-2027)
+- 2026-11-03: RPD hearing-preparation guideline revoked; RPD Practice Notice on Procedural Issues amended for the new RPD Rules, with transitional measures (H; recorded 2026-12-01)
 - 2026-11-03: IRB guidelines lost their numbers; older citations ("Guideline 4", "Guideline 9") still refer to the same documents (H)
 - 2023-10-31: Minors and Accessibility guidelines replaced older versions (H)
 
@@ -100,7 +103,9 @@ Members are expected to apply them or explain why not.
 ## Sources
 - IRPA s.96, s.97, s.98 (read 2026-11-09): https://laws-lois.justice.gc.ca/eng/acts/I-2.5/section-96.html
 - IRB, Interpretation of the Convention Refugee Definition: https://www.irb-cisr.gc.ca/en/legal-policy/legal-concepts/Pages/RefDef.aspx (Chapters 5, 6, 8, 10, 11, 14)
-- Chairperson's guidelines: https://www.irb-cisr.gc.ca/en/legal-policy/policies/Pages/chairperson-guideline.aspx
+- Chairperson's guidelines (page 2026-11-03, read 2026-12-01): https://www.irb-cisr.gc.ca/en/legal-policy/policies/Pages/chairperson-guideline.aspx
+- RPD Practice Notice on Procedural Issues: https://irb-cisr.gc.ca/en/legal-policy/procedures/Pages/rpd-pn-procedural-issues.aspx
+- IRB news, new RPD Rules (2026-11-03): https://irb-cisr.gc.ca/en/news/2026/Pages/new-rpd-rules.aspx
 - Minors: https://www.irb-cisr.gc.ca/en/legal-policy/policies/Pages/GuideDir03.aspx
 - Gender: https://www.irb-cisr.gc.ca/en/legal-policy/policies/Pages/GuideDir04.aspx
 - Accessibility: https://www.irb-cisr.gc.ca/en/legal-policy/policies/Pages/GuideDir08.aspx

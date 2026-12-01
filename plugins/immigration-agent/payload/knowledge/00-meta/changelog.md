@@ -44,7 +44,7 @@
 | 2026-04-30 | PR fee increases: RPRF $600, economic $990, sponsorship $90, sponsored principal $570 | H |  |
 | 2026-05-04 | NB Experience limited to health, education, construction | H |  |
 | 2026-05-26 | eTA partial visa exemption: Indonesia, Malaysia (SOR/2026-87) | H |  |
-| 2026-05-27 | Ebola temporary measures (DRC, South Sudan, Uganda; by last country of residence) to 2026-11-27 | H |  |
+| 2026-05-27 | Ebola temporary measures (DRC, South Sudan, Uganda; by last country of residence) to 2026-11-27; extended 2026-11-27 for 90 days to 2027-02-25 23:59:59 ET | H | https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html |
 | 2026-06-05 | eTA for marine arrivals from St. Pierre and Miquelon (SOR/2026-101) | H |  |
 | 2026-06-25 | Ontario Workforce Priority replaces 8 OINP streams (in force; announced 2026-06-26) | H |  |
 | 2026-06-30 | Start-Up Visa final deadline for 2025-commitment holders | H |  |
@@ -78,7 +78,7 @@
 | 2026-11-03 | New CRS labour market integration factor; LMIA not required for EE job offers (MI 2026-1) | H | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/amendment-2026-1.html |
 | 2026-11-03 | LMIA exemption public policy (s.25.2): no LMIA for FSW arranged employment and FST job offers for ITAs from this date; high-wage tier = occupation's national median, not the client's pay | H | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/exempt-lmia-express-entry.html |
 | 2026-11-03 | Asylum System Reform regs (SOR/2026-218); C-12 provisions in force (SI/2026-59) | H | https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors218-eng.html |
-| 2026-11-03 | RPD Rules amended (SOR/2026-219): single application, personal documents 30 days after referral, no fax | H | https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors219-eng.html |
+| 2026-11-03 | RPD Rules amended (SOR/2026-219): single application, personal documents 30 days after referral, no fax; RPD Practice Notice on Procedural Issues amended (transitional measures); RPD hearing-preparation Chairperson's guideline revoked | H | https://gazette.gc.ca/rp-pr/p2/2026/2026-11-04/html/sor-dors219-eng.html |
 | 2026-11-05 | 2027-2029 Levels Plan tabled | H | https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2027-2029.html |
 | 2026-11-05 | 2027 workers cohort: provinces may nominate SUV / Self-Employed applicants already in process (optional extra PNP space, use by 2027-03-31, no action by applicants) | H | https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/11/building-a-stronger-canada-through-a-well-managed-predictable-immigration-system.html |
 | 2026-11-10 | NWT PNP allocation raised to 350 (+50) | M | https://www.immigratenwt.ca/newsroom |
@@ -100,3 +100,7 @@
 | 2026-10-22 | Quebec immigration ministry renamed MII (minister Catherine Gentilcore); PQ moratorium on economic immigration from abroad is a proposal only | M | https://www.quebec.ca/gouvernement/ministeres-organismes/immigration |
 | 2026-11-20 | Yukon Business Nominee pages removed ('Page not found'); YNP lists only 3 worker streams | H | https://yukon.ca/en/immigration/yukon-business-nominee-program |
 | 2026 | BC Judicial Review Procedure Act s.11 repealed (SBC 2026 c.15); BC PNP JR limit is PIPA s.7(5): 30 days (60 outside Canada) | H |  |
+| 2026-08-20 | Federal Court Special Order: JR applications on the C-12 asylum bars (IRPA s.101(1)(b.1), (b.2)) specially managed and held in abeyance; lead cases 2026-08-28; Direction 2026-10-15 | H | https://www.fct-cf.ca/en/pages/law-and-practice/notices/C-12 |
+| 2026-11-23 | Express Entry rounds resume under the new CRS: #454 PNP 1,999 ITAs CRS 673 (11-23); #455 French 6,000 ITAs CRS 401 (11-25); #456 STEM 600 ITAs CRS 547 (11-26) | H | https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json |
+| 2026-11-26 | Bill C-43 (Budget 2026 Implementation Act, No. 1) first reading: Div. 41 amends the Department of Citizenship and Immigration Act (service delivery for other federal bodies, data sharing incl. SIN); Div. 43 amends C-12 enrolment provisions (not in force) | M | https://www.parl.ca/legisinfo/en/bill/45-1/c-43 |
+| 2026-12-01 | Inadmissibility, restoration and IEC fees up: ARC $501.00; TRP and criminal rehabilitation $250.50; serious criminality $1,252.00; restoration $250.50 (with permit: worker $405.50, student $400.50); IEC $187.75. No transition rule stated | H | https://ircc.canada.ca/english/information/fees/fee-changes.asp |

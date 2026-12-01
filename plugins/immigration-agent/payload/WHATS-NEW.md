@@ -2,6 +2,15 @@
 
 Newest first. Each heading is a version number; firms see the entries newer than their own after an update.
 
+## 1.18.0
+- **Weekly knowledge update (to 2026-12-01).**
+- **New IRCC fees from December 1, 2026:** authorization to return $501.00; temporary resident permit and criminal rehabilitation $250.50; serious criminality rehabilitation $1,252.00; restoration $250.50 (with a new work permit $405.50, with a new study permit $400.50); International Experience Canada $187.75. IRCC's main fee list still shows the old amounts marked "increasing December 1, 2026", so the form and fee check lists these 9 lines until IRCC updates that page.
+- **Express Entry rounds are back** under the new CRS: PNP 1,999 at 673 (Nov 23), French 6,000 at 401 (Nov 25), STEM 600 at 547 (Nov 26).
+- **Ebola measures** (DRC, South Sudan, Uganda) extended to February 25, 2027.
+- **IRB:** the RPD hearing-preparation guideline was revoked on November 3; the RPD practice notice on procedural issues now has transitional measures. **Federal Court:** judicial reviews on the C-12 asylum bars are held in abeyance (refer to a lawyer).
+- **Bill C-43** (budget bill, first reading November 26) amends the Department of Citizenship and Immigration Act.
+- **Provinces:** new BC, Alberta (163 worker nominations left), Newfoundland and Labrador, New Brunswick and Nova Scotia draws; processing times as of November 25.
+
 ## 1.17.9
 - **Knowledge update (Alberta):** AAIP entrepreneur allocation as of the processing page dated 2026-11-18: 41 of 60 nominations issued, 19 left, 208 applications in process (was 39 / 21 / 211 on 2026-11-04). In the Alberta file and the Rural Entrepreneur section.
 

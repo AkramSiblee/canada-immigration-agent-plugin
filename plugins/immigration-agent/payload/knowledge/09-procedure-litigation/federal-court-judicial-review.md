@@ -2,7 +2,7 @@
 domain: 09-procedure-litigation
 topic: federal-court-judicial-review
 status: verified
-last_verified: 2026-11-07
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -24,6 +24,8 @@ sources:
 
 ## Recent changes (2025-2027)
 - IRPA last amended 2026-03-26. No change to s.72-74 (H)
+- 2026-08-20: Federal Court Special Order: JR applications challenging the C-12 asylum ineligibility bars (IRPA s.101(1)(b.1) and (b.2)) are specially managed and held in abeyance; lead cases named 2026-08-28; Direction of 2026-10-15 sets which cases join the group (H; recorded 2026-12-01). Lawyer matter: refer at once and keep the 15-day clock.
+- Federal Court consolidated immigration practice guidelines: current version 2026-06-26 (no change to 2026-12-01)
 
 ## Consultant pitfalls
 - The **15-day** in-Canada clock is very short. Count from the date the client learned of the decision. Calendar it at intake.
@@ -39,3 +41,4 @@ sources:
 ## Sources
 - IRPA ss.72-74 (current to 2026-10-19): https://laws-lois.justice.gc.ca/eng/acts/I-2.5/page-9.html (read 2026-11-07)
 - Canada (MCI) v Vavilov, 2019 SCC 65 (CanLII)
+- Federal Court notices on C-12 bars: https://www.fct-cf.ca/en/pages/law-and-practice/notices/C-12

@@ -2,7 +2,7 @@
 domain: 05-temporary-residence
 topic: work-permit-process-and-status
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 60
 sources:
@@ -126,7 +126,7 @@ Many still need a visa or eTA, and conditions apply.
 
 ### Restoration plus a new permit in one application (restore page 2026-08-28; read 2026-11-17)
 - **One online IMM 5710 application.** Q3: tick **"Restore my status as a worker"** plus the new permit choice. Upload a letter explaining the overstay under Client information > Optional documents. Guide 5553. Paper only for disability or system failure.
-- **Fees:** restoration $246.25 + work permit $155 (+ $100 open work permit holder fee if open; + $85 biometrics if needed). Worker total $401.25 (closed) or $501.25 (open), before biometrics. **The portal does not charge the $155 when restoration is combined:** pay it separately and upload the receipt in Client information. Each family member applies and pays.
+- **Fees (from 2026-12-01):** restoration $250.50 + work permit $155 (+ $100 open work permit holder fee if open; + $85 biometrics if needed). Worker total $405.50 (closed) or $505.50 (open), before biometrics. Before 2026-12-01: $246.25 / $401.25 / $501.25. No transition rule stated (IRCC fee-changes page dated 2026-11-25, H). **The portal does not charge the $155 when restoration is combined:** pay it separately and upload the receipt in Client information. Each family member applies and pays.
 - **Order of assessment:** the officer restores the original status and authorization first, then processes the new permit. Study example on the page: expired worker restoring and getting a study permit in one application.
 - **What the officer assesses (IRPR s.182):** for restoration, that the person kept to the **initial requirements of the status being restored** and breached no other condition (unauthorized work or study defeats it). The new permit is then assessed on **its own** requirements (R200 for a work permit). Restoring as a worker while seeking a different permit: both tests apply. Secondary sources (CILA) report IRCC limits restoration to the **last status and authorization held** (M).
 - **PGWP:** restore as a **student**, not a worker. Apply online for the PGWP within 90 days of study permit expiry, pay $255 PGWP + the restoration fee **on the IRCC payment page** and attach the receipt. No separate restoration application. No work until the PGWP is approved (PGWP apply page 2026-08-28).
@@ -141,7 +141,7 @@ Many still need a visa or eTA, and conditions apply.
   - Apply online: "Applying for an open work permit under an active public policy or pilot program announced by IRCC"; code **MBEOI2024** in both the job title and duties boxes.
   - Permit: open, Manitoba only ("Manitoba NES"), **2 years** or passport expiry, **no further extension**.
   - **Expiry: applications must be received before 2027-12-31.** Later applications, including renewals, are refused.
-  - Fees on the instructions page: $155 + restoration "$229" + $85 biometrics. **Conflict:** the $229 restoration fee is out of date. The fee list shows $246.25 since 2025-12-01. Pay the fee-list amount. Re-checked 2026-11-20: instructions page still 2026-08-19 with "$229" and no $100 OWP holder fee listed; fee list (2026-11-10) $246.25 (H). Whether the $100 holder fee applies isn't stated on the instructions page (unknown; check the portal fee screen).
+  - Fees on the instructions page: $155 + restoration "$229" + $85 biometrics. **Conflict:** the $229 restoration fee is out of date. The fee list shows $246.25 since 2025-12-01, rising to **$250.50 on 2026-12-01** (fee-changes page). Pay the official amount. Re-checked 2026-11-20: instructions page still 2026-08-19 with "$229" and no $100 OWP holder fee listed; fee list (2026-11-10) $246.25 (H). Whether the $100 holder fee applies isn't stated on the instructions page (unknown; check the portal fee screen).
 - **Expired:** the 2024 PNP-candidate policy and its Alberta, Manitoba and Yukon extension (instructions page 2026-08-19). The restore page's generic "participating province or territory" text is not a separate open policy.
 - **No other province or territory has a current support-letter work permit policy** on IRCC's instructions page as of 2026-11-17. Quebec PSTQ applicants use a different policy and are not exempt from restoration (see `open-work-permits.md`).
 

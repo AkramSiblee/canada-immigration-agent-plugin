@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: new-brunswick
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -39,13 +39,17 @@ Official site: welcomenb.ca now redirects to gnb.ca.
 ### EOI
 - Valid **365 days**. Not first-come, first-served. Selection by labour need and allocation.
 
-### Latest rounds
+### Latest rounds (invitation-selection-rounds page, read 2026-12-01) (H)
 | Stream | Draw | Cut-off date | Invitations |
 |---|---|---|---|
+| Skilled Worker (NB Grads + NB Experience) | Nov 13, 2026 | not captured | 198 |
+| AIP | Nov 6 and 16, 2026 | not captured | 73 selected |
+| Strategic Initiative (Francophone Workers in NB; NB Francophone Priorities) | Nov 2, 2026 | not captured | 192 |
 | AIP | Oct 2, 9, 29, 2026 | Oct 1/9/28 | 203 selected |
 | Skilled Worker (NB Grads + NB Experience) | Sep 15-18, 2026 | Sep 13 | 197 |
 | Express Entry | Sep 17, 2026 | Sep 13 | 102 |
 | Strategic Initiative | Sep 11, 2026 | Sep 8 | 251 |
+- November rounds list occupational categories only (no minimum score); the page says rounds depend on labour market needs, available allocation and government priorities. No 2027 notice (2026-12-01).
 
 ### Fees and allocation
 - Not found on the official pages read. **Unresolved.**

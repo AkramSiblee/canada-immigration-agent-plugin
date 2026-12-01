@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: comparison-table
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -30,13 +30,13 @@ sources:
 |---|---|---|---|---|---|---|---|
 | ON | 14,119 | EOI (Workforce Priority grid) | **Ontario Workforce Priority only** (TEER 0-3 offer; TEER 4-5; physicians) | None (closed) | $1,500 / $2,000 GTA | 8 streams replaced (2026-06-25); EOI opened 2026-08-04 | H |
 | BC | 6,254 | Registration (SIRS); Care/Build/Innovate draws | Skilled Worker, Health Authority (+EEBC) | Base, Regional, Strategic Projects | $1,750 | Overhaul 2026-04-23; 35% outside Metro Vancouver | H |
-| AB | 6,603 | WEOI ($135), irregular draws | Opportunity, AEE pathways, Rural Renewal, Tourism and Hospitality | Rural, Graduate, Farm, Foreign Graduate | $1,500 | 495 nominations left (2026-11-04) | H |
+| AB | 6,603 | WEOI ($135), irregular draws | Opportunity, AEE pathways, Rural Renewal, Tourism and Hospitality | Rural, Graduate, Farm, Foreign Graduate | $1,500 | 163 nominations left (processing page 2026-11-18; was 495 on 2026-11-04) | H |
 | SK | **4,761** (official) | Job offer / in-Canada; ISW EOI no scheduled draws | ISW (offer, health, ag, tech pathways), SK work experience | **None (Entrepreneur/Farm closed 2025-03-27)** | $500 | 50% priority sectors; 25% capped sectors with 6 windows | H |
 | MB | **8,000** (incl. +1,761 Aug top-up) | EOI, LAAs | SW in MB, SW Overseas (incl. regional initiatives such as Morden; M), Intl Education | Business Investor (no EOI draws) | $500 SW/IES; $2,500 BIS | Draws 2026-10-22 (1,304) and 2026-11-05 (526) official; $500 fee on official LAA page (2026-11-20) | H |
-| NS | not found (conflict) | EOI pool, monthly selections | Skilled Worker, NS Graduate, NS Express Entry | Entrepreneur | $1,000 / $2,000 (from 2026-09-01) | 4 streams (2026-02-18); 12-mo EOI | M (allocation unofficial) |
+| NS | not found (conflict) | EOI pool, monthly selections | Skilled Worker, NS Graduate, NS Express Entry | Entrepreneur | $1,000 / $2,000 (from 2026-09-01) | 4 streams (2026-02-18); 12-mo EOI; October selections 1,296, highest month of 2026 (EOI page updated 2026-11-19) | M (allocation unofficial) |
 | NB | not found | EOI (365 days) | Skilled Worker, NB EE, Strategic Initiative (Francophone), pilots | Business Immigration | none stated (official page, M) | NAICS 72 excluded; NB Experience limited; AIP designation paused | H (streams); allocation not found |
 | PEI | not official | Monthly EOI draws | Labour Impact, Express Entry | Business Impact (0 ITAs 2026) | **$300** | **1,675** ITAs in 12 draws to 2026-11-09, 0 business (official, read 2026-11-20) | H |
-| NL | not found | EOI batches (Immigration Accelerator) | Skilled Worker, EE Skilled Worker, Intl Graduate | Intl Entrepreneur, Intl Graduate Entrepreneur | none stated (official page, M) | about 3,132 ITAs 2026 | M (allocation not found) |
+| NL | not found | EOI batches (Immigration Accelerator) | Skilled Worker, EE Skilled Worker, Intl Graduate | Intl Entrepreneur, Intl Graduate Entrepreneur | none stated (official page, M) | about 3,436 ITAs 2026 (derived, to 2026-11-26) | M (allocation not found) |
 | YT | 282 | Two EOI windows (Jan, Jul 2026; both closed) | Skilled Worker, Critical Impact, Yukon EE | Business Nominee (pages now 'Page not found'; YNP lists no business stream, 2026-11-20 - do not present as open) | no YNP fee on official pages (employer IRCC compliance fee only) | No carry-forward; both 2026 intakes closed | H |
 | NWT | **350** (2026; 197 + 103 Aug + 50 Nov top-ups) | EOI (Employer-Driven); first come (Francophone, Business) | Employer-Driven (incl. EE), Francophone | Business | $2,800 Business (H); Employer-Driven and Francophone: no NTNP fee (2026 guidelines) | Opened 2026-03-09; 4 EOI draws to Sep 25; next early 2027 | H |
 | NU | — | **No PNP** | — | — | — | — | H |

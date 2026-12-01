@@ -2,7 +2,7 @@
 domain: 05-temporary-residence
 topic: study-permit-status-and-compliance
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -161,9 +161,9 @@ Requirements, PAL/TAL, cap, funds and off-campus work are in `study-permits.md`.
 - Apply **at least 30 days before expiry**, in the IRCC secure account, even if another account was used before. Minors: at least 90 days.
 - Post-secondary: upload the LOA or letter of enrolment. The DLI must verify it; if it doesn't by the deadline, the application is returned and refunded.
 - Applied before expiry: can keep studying under the same conditions while in Canada. **Maintained status doesn't let the person renew a health card or driver's licence or get a SIN card.**
-- **Extension timing and passport (read 2026-11-09):** IRCC says apply at least 30 days before expiry and Help Centre 475 recommends more; IRPR 189 only requires filing before expiry. Permit can't run past the passport; with a new passport in Canada the student can apply again (Help Centre 1504). Same DLI and level: no new PAL. **Restoration needs a new PAL even at the same DLI.** Work continues if the student still qualifies and applied before expiry (work pages 2026-04-15, 05-01). Study extension estimate 53 days (2026-11-04). Conflict: Help Centre 475 still shows a $200 restoration fee; the fee list shows $246.25 ($396.25 with the permit). Use the fee list.
+- **Extension timing and passport (read 2026-11-09):** IRCC says apply at least 30 days before expiry and Help Centre 475 recommends more; IRPR 189 only requires filing before expiry. Permit can't run past the passport; with a new passport in Canada the student can apply again (Help Centre 1504). Same DLI and level: no new PAL. **Restoration needs a new PAL even at the same DLI.** Work continues if the student still qualifies and applied before expiry (work pages 2026-04-15, 05-01). Study extension estimate 53 days (2026-11-04). Conflict: Help Centre 475 still shows a $200 restoration fee; the fee list shows $246.25 ($396.25 with the permit) until 2026-11-30, and the fee-changes page sets **$250.50 ($400.50 with the permit) from 2026-12-01**. Use the official fee pages.
 - **Permit expired, or conditions changed without authorization, or conditions breached:** status lost. Cannot study until restored and the new permit is received.
-- **Restore:** select "Restore my status", explain why, pay the restoration fee ($396.25 with the permit, see `11-forms-fees-processing/fee-schedule.md`). Family members apply and pay separately. TRP applicants do not get maintained status.
+- **Restore:** select "Restore my status", explain why, pay the restoration fee ($400.50 with the permit from 2026-12-01, was $396.25; no transition rule stated; see `11-forms-fees-processing/fee-schedule.md`). Family members apply and pay separately. TRP applicants do not get maintained status.
 
 ### Restoration (R182) and unauthorized work/study bars (read 2026-11-17; Justice Laws current to 2026-10-29)
 - **R182(1):** apply **within 90 days** of losing status. Restoration is available only where status was lost for breaching a **R185(a)** condition (period of stay), **R185(b)(i)-(iii)** (type of work, employer, location) or **R185(c)** (studies: type, institution, location, times). The applicant must also meet the initial requirements, have complied with all other conditions, and not be subject to an IRPA s.22.1 declaration. (H)

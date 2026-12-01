@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: nova-scotia
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -62,11 +62,11 @@ Official site moved: novascotiaimmigration.com redirects to **liveinnovascotia.c
 - **EOI valid 12 months** (from 2026-05-01).
 - Nominee must apply to IRCC within **12 months** of the nominee certificate.
 
-### 2026 selections (monthly totals; NS doesn't publish per-draw data). EOI page "Last Updated: October 23, 2026", read 2026-11-16 (H)
+### 2026 selections (monthly totals; NS doesn't publish per-draw data). EOI page "Last Updated: November 19, 2026", read 2026-12-01 (H)
 | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 363 | 357 | 370 | 161 | 789 | 531 | 671 | 1,212 | 946 | TBD | TBD | TBD |
-- Jan-Sep total: 5,400 (derived). October to December still "TBD" on the page on 2026-11-16.
+| 363 | 357 | 370 | 161 | 789 | 531 | 671 | 1,212 | 946 | 1,296 | TBD | TBD |
+- Jan-Sep total: 5,400 (derived). October **1,296** (highest month of 2026). November and December still "TBD" on 2026-12-01. The page publishes no year-to-date total and no 2027 notice.
 
 ### One-time 2026 selection expansion (2026-07-14)
 - For EOIs submitted on or before 2026-06-30, from people in NS whose work permit expires in 2026 or earlier and who meet one of:
@@ -283,4 +283,4 @@ Source: **NSNP Entrepreneur Stream Application Guide, "September 2026"** (footer
 - AIP (NAICS 72 and NOC 62020 pauses): https://liveinnovascotia.com/atlantic-immigration-program
 - Priorities (2026-04-27): https://liveinnovascotia.com/resources/nominee-program-priorities-nova-scotia
 - Entrepreneur Application Guide (September 2026, 79 pp.): https://liveinnovascotia.com/sites/default/files/2026-02/Guide-NSNP-ENT-English.pdf
-Fees page read 2026-11-07; Entrepreneur guide, entrepreneur page and EOI selection page read 2026-11-17; all other pages read 2026-11-16.
+Fees page read 2026-11-07; Entrepreneur guide, entrepreneur page read 2026-11-17; EOI selection page re-read 2026-12-01 (updated 2026-11-19); all other pages read 2026-11-16.

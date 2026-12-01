@@ -2,7 +2,7 @@
 domain: 01-federal-economic
 topic: express-entry
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -213,6 +213,7 @@ Signed: ______________  [Name], [Title: immediate supervisor / HR officer]
 - 2026-11-03: labour market integration factor in force; qualifying job offers need **no LMIA** (temporary public policy, until revoked) (H)
 - Federal High Skilled admissions target 100,000/yr in 2027-2029 plan (H)
 - 2026-11-07: still no round after #453 (IRCC JSON checked) (H)
+- 2026-11-23: rounds restarted under the new CRS: #454 PNP (1,999 ITAs, CRS 673), #455 French 2026-Version 2 (6,000, 401) on 2026-11-25, #456 STEM 2026-Version 3 (600, 547) on 2026-11-26. No CEC round yet. #456 tie-break date in the JSON (2025-12-02) needs confirmation. Details: category-draws-history.md (IRCC rounds JSON read 2026-12-01) (H)
 
 ## Consultant pitfalls
 - **Job offers now count only for high-wage NOCs** (1.3x/1.5x/2x lists). A TEER 0-3 offer that is not high-wage earns 0 CRS points, though it still may satisfy the FSW grid or FST requirements.
@@ -234,7 +235,7 @@ Signed: ______________  [Name], [Title: immediate supervisor / HR officer]
 - Undeclared family member or prior refusal; misrepresentation
 
 ## Re-verify before advising
-- Post-Nov 3 cut-offs and draw restart date
+- Post-Nov 3 cut-offs (rounds restarted 2026-11-23; latest #456 on 2026-12-01 check; first CEC round under the new CRS not yet held)
 - Proof-of-funds table (expected 2026 update; currently July 2025 figures)
 - LMIA-exemption public policy still in force
 - Any regulatory proposal to merge FSW/CEC/FST into one "federal high-skilled" class (not found on official pages as of 2026-11-07)

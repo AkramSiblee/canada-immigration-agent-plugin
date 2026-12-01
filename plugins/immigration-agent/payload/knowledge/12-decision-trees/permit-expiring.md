@@ -2,7 +2,7 @@
 domain: 12-decision-trees
 topic: permit-expiring
 status: verified
-last_verified: 2026-11-17
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -86,7 +86,7 @@ sources:
 
 6. Out of status (lost status on date X)
    - Within 90 days of X -> restoration (R182) + new permit in one application
-     ($246.25 + permit fee; pay the $155 separately if the portal doesn't charge it).
+     ($250.50 from 2026-12-01, was $246.25, + permit fee; pay the $155 separately if the portal doesn't charge it).
      NO work or study while pending. Restoration covers only restorable breaches
      (period of stay, type of work/employer/location, studies).
    - Manitoba support-letter holders (letter on or before 2025-12-31 + current MB employer):

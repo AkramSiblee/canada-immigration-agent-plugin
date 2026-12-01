@@ -2,7 +2,7 @@
 domain: 02-pnp
 topic: newfoundland-labrador
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
@@ -31,9 +31,14 @@ sources:
 ### EOI
 - EOI model for all economic applications since **2025-02-19**. ITAs are issued in batches using prioritization criteria. Criteria are on the Prioritization Criteria page (not read).
 
-### 2026 ITA batches (official, updated 2026-11-04)
+### 2026 ITA batches (official, page "Updated: Nov. 26, 2026", read 2026-12-01)
 | Date | Total | NLPNP | AIP |
 |---|---|---|---|
+| 2026-11-26 | 57 | 36 | 21 |
+| 2026-11-19 | 98 | 32 | 66 |
+| 2026-11-16 | 54 | 12 | 42 |
+| 2026-11-13 | 38 | 38 | 0 |
+| 2026-11-09 | 57 | 35 | 22 |
 | 2026-11-04 | 25 | 24 | 1 |
 | 2026-11-02 | 50 | 50 | 0 |
 | 2026-10-29 | 85 | 75 | 10 |
@@ -42,9 +47,7 @@ sources:
 | 2026-10-09 | 131 | 130 | 1 |
 | 2026-07-28 | 445 | 400 | 45 |
 | 2026-03-06 | 445 | 362 | 83 |
-- 22 batches from Mar 6 to Nov 4, 2026. Total about **3,132 ITAs** (derived).
-
-- 2026-11-16 batch (added 2026-11-17): 54 total (NLPNP 12, AIP 42). Source: ITA updates page, "Updated: Nov. 16, 2026" (H).
+- 22 batches from Mar 6 to Nov 4, 2026. Total about **3,132 ITAs** (derived). Adding the five batches Nov 9-26 (304) gives about **3,436** to 2026-11-26 (derived, not published). No 2027 notice on the page (H).
 
 ### AIP
 - Active. AIP ITAs continue in 2026 batches. No pause stated.
@@ -141,6 +144,6 @@ Sources: overview https://www.gov.nl.ca/immigration/immigrating-to-newfoundland-
 ## Sources
 - NL Immigration: https://www.gov.nl.ca/immigration
 - NLPNP overview: https://www.gov.nl.ca/immigration/immigrating-to-newfoundland-and-labrador/provincial-nominee-program/overview/
-- ITA updates (2026-11-04): https://www.gov.nl.ca/immigration/invitations-to-apply-updates/
+- ITA updates (updated 2026-11-26, read 2026-12-01): https://www.gov.nl.ca/immigration/invitations-to-apply-updates/
 All read 2026-11-07.
 - Entrepreneur pages (IE/IGE overview + eligibility), candidate FAQs, prioritization criteria, IRCC C60/C11 page: read 2026-11-17 (URLs in front matter and the Entrepreneur streams section).

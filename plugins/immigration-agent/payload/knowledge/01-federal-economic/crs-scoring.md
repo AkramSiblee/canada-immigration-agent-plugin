@@ -179,7 +179,7 @@ _Read in full 2026-11-17: MI 2026-1 (page 2026-11-03), CRS criteria page (2026-1
 ## Re-verify before advising
 - High-wage list changes (no stated cadence); exact count per tier
 - LMIA exemption public policy still in force
-- First round after 2026-11-03: none published as of 2026-11-17 (last #453 on 2026-10-28; IRCC rounds JSON)
+- First rounds under the new CRS: #454 PNP 2026-11-23 (CRS 673), #455 French 2026-11-25 (401), #456 STEM 2026-11-26 (547) (IRCC rounds JSON, read 2026-12-01). Watch for the first CEC or general round
 - Whether IRCC fixes the profile LMIA field (00000 workaround)
 
 ## Sources

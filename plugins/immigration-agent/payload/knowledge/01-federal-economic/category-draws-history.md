@@ -2,11 +2,12 @@
 domain: 01-federal-economic
 topic: category-draws-history
 status: verified
-last_verified: 2026-11-20
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 30
 sources:
   - https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/express-entry-updates-top-researchers-continue-contributing-canada-innovation-ecosystem.html
+  - https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/remove-barriers-researchers-express-entry.html
   - https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html
   - https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json
   - https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html
@@ -28,7 +29,7 @@ sources:
 | French-language proficiency | Renewed | NCLC 7 all four abilities |
 | Healthcare and social services | Renewed | 12 months in an eligible occupation, last 3 yrs (Canada or abroad) |
 | Trades | Renewed | 12 months, last 3 yrs |
-| STEM | Renewed (no 2026 round held) | 12 months, last 3 yrs |
+| STEM | Renewed (first 2026 round #456 on 2026-11-26) | 12 months, last 3 yrs |
 | Education | Renewed (no 2026 round held) | 12 months, last 3 yrs |
 | Transport | **New** | 12 months, last 3 yrs |
 | Physicians with Canadian work experience | **New** (announced Dec 2025) | 12 months **in Canada** |
@@ -58,14 +59,17 @@ sources:
 | Researchers with Canadian work experience | 1 (41200) since 2026-11-18; 41201 removed | 12 months, past 3 yrs, **in Canada** |
 | Skilled military recruits | 3 (40042, 42102, 43204) | No experience test. FSMA with 10+ yrs continuous foreign service, a CAF offer of 3+ yrs, and a 2-yr+ post-secondary credential |
 | French-language proficiency | none (1 placeholder row) | NCLC 7 in all four abilities; no NOC |
-- **Researchers change (IRCC notice 2026-11-18) (H):** NOC 41201 (post-secondary teaching and research assistants) "will no longer be eligible" for the researchers category; only 41200 (university professors and lecturers) remains. Canadian 41200 experience and job offers paid by Canadian entities through stipends, grants, bursaries or scholarships now count toward CEC and FSW experience requirements and earn CRS points. No separate effective date (notice dated 2026-11-18), no transition wording, nothing on existing ITAs; IRCC tells candidates to update their profile. Unknown: whether the category page and the MI are amended yet, and how stipend-paid experience is proved (no instructions found).
+- **Researchers change (IRCC notice 2026-11-18) (H):** NOC 41201 (post-secondary teaching and research assistants) "will no longer be eligible" for the researchers category; only 41200 (university professors and lecturers) remains. Canadian 41200 experience and job offers paid by Canadian entities through stipends, grants, bursaries or scholarships now count toward CEC and FSW experience requirements and earn CRS points. No separate effective date (notice dated 2026-11-18), no transition wording, nothing on existing ITAs; IRCC tells candidates to update their profile. **Legal basis located 2026-12-01:** "Temporary public policy to remove barriers to permanent residence for researchers with work experience in Canada", dated 2026-11-17 on the IRCC public policies index (index modified 2026-11-18); policy text not yet read in full (H for existence). Unknown: whether the category page and the MI are amended yet, and how stipend-paid experience is proved (no instructions found).
 - **Experience (since 2026-02-18; renewed categories went from 6 to 12 months):** 12 months full-time or equal part-time within the past 3 years, in **one** listed occupation. The IRCC page says the experience "does not need to be continuous", so don't describe it as "12 months continuous".
 - STEM includes 63100 (Insurance agents and brokers, TEER 3). This was re-confirmed on 2026-11-17 and is not a data error. Trades includes 63201 (Butchers) and 22303 (Construction estimators). Transport is the four aviation/automotive NOCs only: 72404, 72600, 22313, 72410.
 - Physicians: the page adds no licensing or practice-ready condition beyond "meet all requirements in the instructions for that round". Read the round's ministerial instructions.
 
-### 2026 draw log (IRCC rounds JSON; #389-#453)
+### 2026 draw log (IRCC rounds JSON; #389-#456)
 | # | Date | Type | ITAs | Min CRS |
 |---|---|---|---|---|
+| 456† | 2026-11-26 | STEM (2026-Version 3) | 600 | 547 |
+| 455† | 2026-11-25 | French (2026-Version 2) | 6,000 | 401 |
+| 454† | 2026-11-23 | PNP | 1,999 | 673 |
 | 453 | 2026-10-28 | Transport | 150 | 477 |
 | 452 | 2026-10-27 | French | 5,000 | 407 |
 | 451 | 2026-10-26 | PNP | 792 | 761 |
@@ -132,10 +136,12 @@ sources:
 | 390* | 2026-01-07 | CEC | 8,000 | 511 |
 | 389* | 2026-01-05 | PNP | 574 | 711 |
 \* Rows #389-#406 re-verified directly against the IRCC JSON on 2026-11-07 (H). Tie-break timestamps are in the feed.
+† **New CRS** (MI 2026-1, from 2026-11-03). Read from the IRCC JSON 2026-12-01 (H). Not comparable with the old-CRS rows below them.
 
-**2026 summary (65 rounds):**
-- Rounds by type: PNP 21, CEC 18, French 12, Healthcare 3, Physicians 3, Senior managers 3, Trades 2, Transport 2, Military 1. **No general (all-program) or FSW-only rounds.**
-- Min CRS ranges: PNP 697-805; CEC 507-523; French 382-435; Healthcare 467-475; Trades 476-477; Transport 470-477; Senior managers 389-429; Physicians 169-223; Military 368.
+**2026 summary (68 rounds):**
+- Rounds by type: PNP 22, CEC 18, French 13, Healthcare 3, Physicians 3, Senior managers 3, Trades 2, Transport 2, STEM 1, Military 1. **No general (all-program) or FSW-only rounds.**
+- Old-CRS min ranges (#389-#453): PNP 697-805; CEC 507-523; French 382-435; Healthcare 467-475; Trades 476-477; Transport 470-477; Senior managers 389-429; Physicians 169-223; Military 368.
+- New-CRS cut-offs so far (#454-#456): PNP 673; French 401; STEM 547.
 
 **2025 summary (58 rounds, #331-#388):**
 - Rounds by type: PNP 24, CEC 15, French 9, Healthcare 7, Education 2, Trades 1
@@ -147,8 +153,16 @@ sources:
 - **Checked 2026-11-08 (IRCC JSON, raw text):** latest round is still **#453 (2026-10-28)**, Transport, 150 ITAs, CRS 477. No round under the new CRS yet. The rounds page itself is dated 2026-10-16 and its latest-round block is script-filled, so use the JSON.
 
 #### First rounds under the new CRS (from 2026-11-03)
-- **None as of 2026-11-20 (JSON re-checked 2026-11-20: still starts at #453; secondary trackers also report no November round, only predictions).** Earlier check: **none as of 2026-11-17 (JSON checked).** The IRCC rounds JSON (newest first) still starts at #453 (2026-10-28, Transport Occupations 2026-Version 2, 150 ITAs, CRS 477, tie-break 2026-06-04 21:48:22 UTC). No drawNumber above 453 (H). A web search found no secondary report of a November 2026 round either.
-- When the first rounds appear, log: number, date, type/category, ITAs, CRS cut-off and tie-break.
+- **Rounds restarted 2026-11-23** after a pause of almost 4 weeks (IRCC had said "up to 2 weeks"). IRCC rounds JSON, read 2026-12-01 (H). All three use the score distribution as of 2026-11-22.
+
+| # | Date (UTC time) | Round (IRCC drawName) | ITAs | Min CRS | Tie-break (UTC) |
+|---|---|---|---|---|---|
+| 454 | 2026-11-23 12:52:16 | Provincial Nominee Program | 1,999 | 673 | 2026-07-31 03:50:44 |
+| 455 | 2026-11-25 14:01:50 | French-Language proficiency 2026-Version 2 | 6,000 | 401 | 2026-09-12 21:59:55 |
+| 456 | 2026-11-26 12:52:00 | STEM occupations, 2026-Version 3 | 600 | 547 | **2025-12-02 16:52:51 (needs confirmation)** |
+- **#456 tie-break date needs confirmation:** the JSON gives 2025-12-02, almost a year before the round, unlike the other two. It may be a data error. Check the #456 round page before relying on it.
+- First STEM round of 2025-2026 (none in the 2025 log). Still no CEC round under the new CRS. #454 is the largest PNP round of 2026 (1,999). Its 673 cut-off is not comparable with old-CRS PNP rounds (697-805).
+- Earlier checks found no round after #453 (2026-11-07, -08, -13, -17, -20).
 
 ## Recent changes (2025-2027)
 - 2026-02-18: 2026 categories announced. New: transport, physicians, senior managers, researchers, military. Renewed: French, healthcare, trades, STEM, education. 12-month experience rule (H)
@@ -157,13 +171,14 @@ sources:
 - 2026-11-08: still no round after #453 (IRCC JSON checked) (H)
 - 2026-11-13: still no round after #453 (IRCC JSON checked) (H)
 - 2026-11-17: still no round after #453 (IRCC JSON checked). Category NOC lists stored in templates/ee/category-nocs.csv (page 2026-10-16) (H)
+- 2026-11-23 to 2026-11-26: first rounds under the new CRS: #454 PNP 1,999 / 673; #455 French 6,000 / 401; #456 STEM 600 / 547 (IRCC JSON read 2026-12-01) (H)
 
 ## Consultant pitfalls
 - FSW-only candidates outside Canada with no French or PNP have had no realistic route in 2025-2026. CEC, French and PNP dominated. Advise PNP or French as levers.
 - French is the lowest-cutoff large category (382-435). NCLC 7 in all four abilities is often the best single investment.
 - The category experience must be in **one** listed occupation. Physicians, senior managers and researchers need it in Canada.
 - Don't quote third-party draw trackers. They disagree with IRCC; use the JSON feed.
-- STEM and education are renewed but undrawn in 2026. Don't promise category draws there.
+- STEM had one round (#456, 2026-11-26, 600 ITAs). Education is renewed but undrawn in 2026. Don't promise category draws there.
 - Chefs (62200) and cooks (63200) are in no category. Butchers (63201) are the only food trade in Trades. Neither is on the high-wage list, and 62200 is not on the select TEER 2-3 list for spouse OWPs. Both remain FST-eligible NOC groups (IRCC pages read 2026-11-08) (H).
 
 ## Common refusal reasons
@@ -173,12 +188,13 @@ sources:
 - Draw trackers disagree; use IRCC rounds page or JSON only
 - Post-Nov 3 cut-offs (first round after rescoring)
 - Researchers category first round
-- First rounds under the new CRS: re-check the IRCC JSON for drawNumber > 453 (last checked 2026-11-17: none)
+- New-CRS rounds: re-check the IRCC JSON for drawNumber > 456 (last checked 2026-12-01). Confirm the #456 tie-break date (JSON shows 2025-12-02). First CEC round under the new CRS: not yet held
 - Category NOC lists: if the category-based selection page date moves past 2026-10-16, re-read it and refresh templates/ee/category-nocs.csv
 
 ## Sources
-- IRCC rounds JSON (read 2026-11-17): https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json
+- IRCC rounds JSON (read 2026-12-01; latest #456): https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json
 - Rounds page: https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-rounds.html
+- Researchers public policy (2026-11-17): https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/remove-barriers-researchers-express-entry.html
 - Category-based selection: https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html
 - News 2026-02-18: https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html
 - Backgrounder 2026-02-18: https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/attracting-the-worlds-best-talent-to-fill-canadas-labour-gaps-and-build-our-economy.html

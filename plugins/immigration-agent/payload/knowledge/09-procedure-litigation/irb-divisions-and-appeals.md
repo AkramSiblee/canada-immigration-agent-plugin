@@ -2,7 +2,7 @@
 domain: 09-procedure-litigation
 topic: irb-divisions-and-appeals
 status: verified
-last_verified: 2026-11-08
+last_verified: 2026-12-01
 confidence: H
 review_every_days: 90
 sources:
@@ -34,6 +34,7 @@ sources:
   - Changes to basis of claim information: without delay, and no later than 5 days after the notice to appear.
   - Abandonment before referral: hearing or written submissions. Fax is no longer accepted.
   - Former r.34(3)(a) continues for claims referred before the Rules came into force.
+- 2026-11-03: RPD Practice Notice on Procedural Issues amended to match the new Rules, with temporary transitional measures and a Q&A; RPD hearing-preparation guideline revoked (H; transitional details not yet read): https://irb-cisr.gc.ca/en/legal-policy/procedures/Pages/rpd-pn-procedural-issues.aspx
 
 ## Consultant pitfalls
 - **Calendar IAD deadlines from the receipt date.** 30 days for sponsorship and removal, 60 days for residency obligation.
@@ -44,7 +45,7 @@ sources:
 - n/a
 
 ## Re-verify before advising
-- IRB C-12 practice notices (SOR/2026-219 read 2026-11-08)
+- IRB C-12 practice notices (SOR/2026-219 read 2026-11-08); read the PNPI transitional measures before advising on a claim referred around 2026-11-03
 
 ## Sources
 - IAD Rules 2022 (SOR/2022-277, current to 2026-10-19): https://laws-lois.justice.gc.ca/eng/regulations/SOR-2022-277/page-1.html
